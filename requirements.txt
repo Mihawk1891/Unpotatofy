@@ -1,5 +1,3 @@
-# Image Enhancement System - Python Requirements
-# ==============================================
 
 # Core Dependencies (Required)
 # -----------------------------
