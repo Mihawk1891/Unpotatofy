@@ -1,4 +1,4 @@
-# Unpotatofy-utility
+# Unpotatofy
 
 A robust, modular image enhancement pipeline using lightweight GAN models for deblurring, super-resolution, and colorization with fully offline operation.
 
