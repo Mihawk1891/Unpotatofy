@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Models (large files)
+models/*.pth
+models/*.pt
+models/*.ckpt
+models/*.safetensors
+
+# Input/Output directories
+input_images/*.jpg
+input_images/*.png
+input_images/*.jpeg
+input_images/*.bmp
+output_images/*.jpg
+output_images/*.png
+output_images/*.jpeg
+output_images/*.bmp
+
+# Keep directory structure but ignore contents
+!input_images/.gitkeep
+!output_images/.gitkeep
+!models/.gitkeep
+
+# Demo results
+demo_images/
+demo_results/
+comparisons/
+
+# Logs and temp files
+logs/
+*.log
+test_results.json
+batch_summary.json
+TEST_REPORT.md
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project specific
+*.tmp
+*.bak
+
+.idea

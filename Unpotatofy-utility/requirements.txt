@@ -1,0 +1,46 @@
+# Image Enhancement System - Python Requirements
+# ==============================================
+
+# Core Dependencies (Required)
+# -----------------------------
+opencv-python>=4.8.0       # Computer vision and image processing
+numpy>=1.24.0             # Numerical computing
+Pillow>=10.0.0            # Image file handling
+
+# Deep Learning (Required for GAN models)
+# ----------------------------------------
+torch>=2.0.0              # PyTorch framework
+torchvision>=0.15.0       # PyTorch vision utilities
+
+# Optional Dependencies
+# ----------------------
+scikit-image>=0.21.0      # Quality metrics (PSNR, SSIM)
+psutil>=5.9.0             # Memory monitoring
+matplotlib>=3.7.0         # Visualization
+tqdm>=4.65.0              # Progress bars
+
+# Installation Instructions
+# --------------------------
+#
+# Install all required dependencies:
+#   pip install -r requirements.txt
+#
+# For CPU-only systems (no CUDA):
+#   pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+#
+# For systems with limited resources (skip PyTorch):
+#   pip install opencv-python numpy pillow scikit-image
+#   # Note: This will only run demo mode with classical CV
+#
+# For development:
+#   pip install -r requirements.txt
+#   pip install pytest black flake8
+
+# Alternative Lightweight Options
+# --------------------------------
+# If PyTorch is too heavy for your system, the demo mode works with just:
+# - opencv-python
+# - numpy
+# - pillow
+#
+# The demo uses classical computer vision techniques and requires no deep learning.
